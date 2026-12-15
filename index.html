@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Golden Foundation — Building Brighter Futures in Uganda</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <script src="https://js.paystack.co/v1/inline.js"></script>
+</head>
+<body>
+  <header class="site-header">
+    <nav class="nav-pill">
+      <a href="#" class="logo">The Golden Foundation</a>
+      <button class="menu-toggle" aria-label="Menu">☰</button>
+      <ul class="nav-links">
+        <li><a href="#about">About</a></li>
+        <li><a href="#work">Our Work</a></li>
+        <li><a href="#stories">Stories</a></li>
+        <li><a href="#gallery">Gallery</a></li>
+        <li><a href="#donate" class="nav-donate">Donate</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <section class="hero">
+    <div class="hero-content">
+      <p class="tagline">GIVING HOPE, BUILDING FUTURES</p>
+      <h1>A brighter path for every child.</h1>
+      <p class="hero-sub">The Golden Foundation creates opportunities for Ugandan children and families through education, food, clean water, healthcare, and shelter.</p>
+      <div class="hero-buttons">
+        <a href="#stories" class="btn btn-outline">Read a story →</a>
+        <a href="#donate" class="btn btn-primary">Donate now</a>
+      </div>
+    </div>
+  </section>
+
+  <section id="progress" class="progress-section">
+    <div class="container">
+      <h2>Our Goal: $110,000</h2>
+      <div class="progress-bar">
+        <div class="progress-fill" id="progressFill" style="width: 0%"></div>
+      </div>
+      <div class="progress-stats">
+        <span id="raisedAmount">$0</span> raised of <strong>$110,000</strong>
+      </div>
+      <p class="supporters"><span id="supporterCount">0</span> supporters</p>
+    </div>
+  </section>
+
+  <section id="gallery" class="gallery-section">
+    <div class="container">
+      <p class="section-label">GALLERY</p>
+      <h2>Moments of hope</h2>
+      <p class="gallery-intro">Slide through the faces and stories of the children we serve.</p>
+      
+      <div class="gallery-slider">
+        <button class="slider-btn prev" aria-label="Previous">‹</button>
+        <div class="slider-track" id="sliderTrack">
+          <div class="slide">
+            <img src="images/ad4ebdc9-9341-46ef-ba8d-3c367769aeec.jpg" alt="A child smiling with hope">
+          </div>
+          <div class="slide">
+            <video controls poster="images/ad4ebdc9-9341-46ef-ba8d-3c367769aeec.jpg" playsinline>
+              <source src="images/fe67ff68-4e51-4c91-b250-5b11a1338548.MP4" type="video/mp4">
+            </video>
+          </div>
+          <div class="slide">
+            <img src="images/e8dc5db2-ea4c-41f4-bdc3-f053595e8e2a.jpg" alt="Child in school uniform">
+          </div>
+          <div class="slide">
+            <img src="images/685d4c84-952e-4290-9fe4-4ecd7743cf91.jpg" alt="Children sharing a meal">
+          </div>
+          <div class="slide">
+            <img src="images/a500758c-fcb2-4f9e-b568-29b58892a75b.jpg" alt="Learning music">
+          </div>
+          <div class="slide">
+            <img src="images/12d034bc-af78-4db9-a912-9c6c9d61b3fc.jpg" alt="Children eating together">
+          </div>
+          <div class="slide">
+            <img src="images/d0c434b8-4e04-4d52-8864-9750ddb7c328.jpg" alt="Child with backpack">
+          </div>
+          <div class="slide">
+            <img src="images/0171fc2f-db8e-4413-8a9c-8f98b8452992.jpg" alt="Children">
+          </div>
+          <div class="slide">
+            <img src="images/28869ea2-9c6e-46ec-bc7b-6f8e90aa7232.jpg" alt="Closeup">
+          </div>
+          <div class="slide">
+            <img src="images/63e46f23-712c-45c5-b75d-e4eaac51aa65.jpg" alt="Performance">
+          </div>
+          <div class="slide">
+            <img src="images/fe101cfb-4965-4745-a6c4-eb7e84b00e97.jpg" alt="Sharing">
+          </div>
+          <div class="slide">
+            <img src="images/c5f3b71b-07e0-434a-9470-26f086fcdde2.jpg" alt="Group">
+          </div>
+        </div>
+        <button class="slider-btn next" aria-label="Next">›</button>
+      </div>
+      <div class="slider-dots" id="sliderDots"></div>
+    </div>
+  </section>
+
+  <section id="stories" class="story-section">
+    <div class="container">
+      <p class="section-label">MEET THE CHILDREN</p>
+      <h2>Hope rises.<br>Futures take shape.</h2>
+      <p class="story-text">Every child we serve carries a dream — to learn, to play, to grow, and to one day give back to their community. Your support turns those dreams into daily reality.</p>
+      <a href="#donate" class="btn btn-primary">Support their story →</a>
+    </div>
+  </section>
+
+  <section id="work" class="work-section">
+    <div class="container">
+      <p class="section-label">OUR WORK</p>
+      <h2>Creating opportunity from every direction.</h2>
+      <div class="work-grid">
+        <div class="work-card">
+          <img src="images/8dabd3bf-5a0b-4c22-8e83-dc8ec546e9d1.jpg" alt="Education">
+          <h3>Education</h3>
+          <p>School fees, uniforms, books, and safe learning spaces so every child can attend class and stay in school.</p>
+        </div>
+        <div class="work-card">
+          <img src="images/675bf172-b251-4630-ad16-4546eb7a11c9.jpg" alt="Food">
+          <h3>Food & Nutrition</h3>
+          <p>Daily meals and nutrition support that give children the energy to learn and grow.</p>
+        </div>
+        <div class="work-card">
+          <img src="images/bee10023-2cfa-4103-b009-9a3fae0cc7ce.jpg" alt="Water">
+          <h3>Clean Water</h3>
+          <p>Access to clean, safe water for drinking, cooking, and hygiene in the communities we serve.</p>
+        </div>
+        <div class="work-card">
+          <img src="images/68930193-0b6a-41ff-8f66-9775917f2788.jpg" alt="Healthcare">
+          <h3>Healthcare</h3>
+          <p>Medical care, check-ups, and health support so children stay strong and can keep learning.</p>
+        </div>
+        <div class="work-card">
+          <img src="images/528f0937-27c0-4bc4-90af-15e948a10799.jpg" alt="Shelter">
+          <h3>Shelter & Infrastructure</h3>
+          <p>Safe places to live, learn, and gather — building the foundation for lasting change.</p>
+        </div>
+        <div class="work-card">
+          <img src="images/a552a2df-ca59-413f-90c4-32d5f1e80424.jpg" alt="Community">
+          <h3>Community</h3>
+          <p>Lasting change happens when families and communities are part of the solution.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="donate" class="donate-section">
+    <div class="container">
+      <p class="section-label">MAKE A DIFFERENCE</p>
+      <h2>Your gift changes a life today.</h2>
+      <p class="donate-intro">Support education, food, clean water, healthcare, and shelter for children and families in Uganda. Donate securely with any credit or debit card from anywhere in the world. Payments are processed in USD equivalent and go directly to our account.</p>
+
+      <form id="donationForm" class="donation-form">
+        <div class="amount-buttons">
+          <button type="button" class="amount-btn" data-amount="25">$25</button>
+          <button type="button" class="amount-btn" data-amount="50">$50</button>
+          <button type="button" class="amount-btn" data-amount="100">$100</button>
+          <button type="button" class="amount-btn" data-amount="250">$250</button>
+          <button type="button" class="amount-btn" data-amount="500">$500</button>
+        </div>
+        <div class="form-group">
+          <label for="amount">Or enter custom amount (USD)</label>
+          <input type="number" id="amount" min="1" step="1" placeholder="e.g. 75" required>
+        </div>
+        <div class="form-group">
+          <label for="name">Your Name (leave blank for anonymous)</label>
+          <input type="text" id="name" placeholder="Name">
+        </div>
+        <div class="form-group checkbox">
+          <input type="checkbox" id="anonymous">
+          <label for="anonymous">Donate anonymously</label>
+        </div>
+        <button type="submit" class="btn btn-primary btn-large" id="payButton">Donate Now</button>
+      </form>
+
+      <div class="donations-section">
+        <div class="donations-tabs">
+          <button class="tab active" data-tab="recent">Recent Donations</button>
+          <button class="tab" data-tab="top">Top Donations</button>
+        </div>
+        <ul id="donationsList" class="donations-list"></ul>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <div class="container">
+      <p class="footer-logo">The Golden Foundation</p>
+      <p>Based in Uganda. Empowering children and families with education, food, clean water, healthcare, and shelter.</p>
+      <p class="footer-small">&copy; 2026 The Golden Foundation. Secure payments powered by Paystack.</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
